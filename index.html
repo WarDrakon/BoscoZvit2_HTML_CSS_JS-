@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="eNMT — онлайн-курси підготовки до НМТ 2026. Математика, Українська мова, Історія, Фізика, Англійська. Готуйся ефективно!" />
+  <meta name="keywords" content="НМТ, підготовка до НМТ, курси НМТ, онлайн курси, eNMT" />
+  <title>eNMT — Підготовка до НМТ 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700;900&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="theme-light">
+
+  <div class="cookie-bar" data-cookie-bar>
+    <div class="cookie-bar__inner">
+      <svg class="cookie-bar__icon" width="28" height="28" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/><circle cx="8.5" cy="9.5" r="1.5" fill="currentColor"/><circle cx="15" cy="8" r="1" fill="currentColor"/><circle cx="15.5" cy="14.5" r="1.5" fill="currentColor"/><circle cx="9" cy="14.5" r="1" fill="currentColor"/><circle cx="12" cy="17" r="1" fill="currentColor"/></svg>
+      <p class="cookie-bar__text">Ми використовуємо файли cookie для покращення роботи сайту та персоналізації навчання. <a href="#" class="cookie-bar__link">Детальніше</a></p>
+      <div class="cookie-bar__actions">
+        <button class="cookie-bar__btn cookie-bar__btn--accept" data-cookie-accept>Прийняти</button>
+        <button class="cookie-bar__btn cookie-bar__btn--decline" data-cookie-decline>Відхилити</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="header" data-header>
+    <div class="container header__inner">
+      <a href="#" class="header__logo">
+        <span class="header__logo-e">e</span>NMT
+      </a>
+      
+      <nav class="header__nav" data-nav>
+        <ul class="header__nav-list">
+          <li><a href="#courses" class="header__nav-link">Курси</a></li>
+          <li><a href="#subjects" class="header__nav-link">Предмети</a></li>
+          <li><a href="#results" class="header__nav-link">Результати</a></li>
+          <li><a href="#faq" class="header__nav-link">FAQ</a></li>
+          <li><a href="#contacts" class="header__nav-link">Контакти</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__controls">
+        <button class="theme-toggle" data-theme-toggle aria-label="Змінити тему">
+          <svg class="theme-toggle__sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="theme-toggle__moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="btn btn--outline header__cta" data-modal-trigger>Безкоштовний урок</button>
+        <button class="burger" data-burger aria-label="Відкрити меню">
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" data-mobile-menu>
+    <div class="mobile-menu__overlay" data-menu-overlay></div>
+    <nav class="mobile-menu__panel" data-menu-panel>
+      <button class="mobile-menu__close" data-menu-close aria-label="Закрити меню">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <a href="#" class="mobile-menu__logo"><span>e</span>NMT</a>
+      <ul class="mobile-menu__list">
+        <li><a href="#courses" class="mobile-menu__link" data-menu-link>Курси</a></li>
+        <li><a href="#subjects" class="mobile-menu__link" data-menu-link>Предмети</a></li>
+        <li><a href="#results" class="mobile-menu__link" data-menu-link>Результати</a></li>
+        <li><a href="#faq" class="mobile-menu__link" data-menu-link>FAQ</a></li>
+        <li><a href="#contacts" class="mobile-menu__link" data-menu-link>Контакти</a></li>
+      </ul>
+      <button class="btn btn--primary mobile-menu__cta" data-modal-trigger data-menu-link>Безкоштовний урок</button>
+    </nav>
+  </div>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content reveal-left">
+          <div class="hero__badge">НМТ 2026 🎯</div>
+          <h1 class="hero__title">Підготовка до<br /><span class="hero__title-accent">НМТ</span> онлайн</h1>
+          <p class="hero__desc">Інтерактивні курси, живі вебінари та практичні тести від найкращих репетиторів України. Починай зараз — вступ мрії стане реальністю.</p>
+          <div class="hero__actions">
+            <button class="btn btn--primary btn--lg" data-modal-trigger>Почати безкоштовно</button>
+            <a href="#courses" class="btn btn--ghost btn--lg">Переглянути курси</a>
+          </div>
+          <div class="hero__stats">
+            <div class="hero__stat">
+              <strong>12 000+</strong>
+              <span>студентів</span>
+            </div>
+            <div class="hero__stat">
+              <strong>98%</strong>
+              <span>вступили</span>
+            </div>
+            <div class="hero__stat">
+              <strong>8</strong>
+              <span>предметів</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero__visual reveal-right">
+          <div class="hero__card hero__card--main">
+            <div class="hero__card-top">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span>Математика</span>
+            </div>
+            <div class="hero__progress-label">Прогрес курсу</div>
+            <div class="hero__progress-bar"><div class="hero__progress-fill" style="width:72%"></div></div>
+            <div class="hero__progress-val">72%</div>
+          </div>
+          <div class="hero__card hero__card--streak">
+            <strong>🔥 14</strong>
+            <span>днів поспіль</span>
+          </div>
+          <div class="hero__card hero__card--score">
+            <strong>187</strong>
+            <span>балів у тесті</span>
+          </div>
+          <div class="hero__blob"></div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="countdown reveal-up">
+          <p class="countdown__label">До НМТ 2026 залишилось:</p>
+          <div class="countdown__timer">
+            <div class="countdown__unit"><span class="countdown__num" data-days>00</span><span class="countdown__sub">днів</span></div>
+            <div class="countdown__sep">:</div>
+            <div class="countdown__unit"><span class="countdown__num" data-hours>00</span><span class="countdown__sub">годин</span></div>
+            <div class="countdown__sep">:</div>
+            <div class="countdown__unit"><span class="countdown__num" data-minutes>00</span><span class="countdown__sub">хвилин</span></div>
+            <div class="countdown__sep">:</div>
+            <div class="countdown__unit"><span class="countdown__num" data-seconds>00</span><span class="countdown__sub">секунд</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="subjects" id="subjects">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <h2 class="section-title">Предмети</h2>
+          <p class="section-desc">Обери свій напрям та починай підготовку вже сьогодні</p>
+        </div>
+        <div class="subjects__grid">
+          <article class="subject-card reveal-up" style="--delay:0s">
+            <div class="subject-card__icon subject-card__icon--math">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </div>
+            <h3 class="subject-card__title">Математика</h3>
+            <p class="subject-card__desc">Алгебра, геометрія, теорія ймовірностей. 120 уроків.</p>
+            <div class="subject-card__meta"><span>120 уроків</span><span>4.9 ⭐</span></div>
+            <a href="#courses" class="subject-card__link">Детальніше →</a>
+          </article>
+          <article class="subject-card reveal-up" style="--delay:0.08s">
+            <div class="subject-card__icon subject-card__icon--ukr">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+            </div>
+            <h3 class="subject-card__title">Українська мова</h3>
+            <p class="subject-card__desc">Орфографія, пунктуація, стилістика. Від основ до 200 балів.</p>
+            <div class="subject-card__meta"><span>98 уроків</span><span>4.8 ⭐</span></div>
+            <a href="#courses" class="subject-card__link">Детальніше →</a>
+          </article>
+          <article class="subject-card reveal-up" style="--delay:0.16s">
+            <div class="subject-card__icon subject-card__icon--history">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <h3 class="subject-card__title">Історія України</h3>
+            <p class="subject-card__desc">Хронологія, персоналії, картографія. 150+ тестів.</p>
+            <div class="subject-card__meta"><span>110 уроків</span><span>4.9 ⭐</span></div>
+            <a href="#courses" class="subject-card__link">Детальніше →</a>
+          </article>
+          <article class="subject-card reveal-up" style="--delay:0.24s">
+            <div class="subject-card__icon subject-card__icon--physics">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/></svg>
+            </div>
+            <h3 class="subject-card__title">Фізика</h3>
+            <p class="subject-card__desc">Механіка, електрика, оптика. Розбір завдань НМТ.</p>
+            <div class="subject-card__meta"><span>105 уроків</span><span>4.7 ⭐</span></div>
+            <a href="#courses" class="subject-card__link">Детальніше →</a>
+          </article>
+          <article class="subject-card reveal-up" style="--delay:0.32s">
+            <div class="subject-card__icon subject-card__icon--english">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <h3 class="subject-card__title">Англійська мова</h3>
+            <p class="subject-card__desc">Grammar, Vocabulary, Reading, Listening. B2 рівень.</p>
+            <div class="subject-card__meta"><span>88 уроків</span><span>4.8 ⭐</span></div>
+            <a href="#courses" class="subject-card__link">Детальніше →</a>
+          </article>
+          <article class="subject-card reveal-up" style="--delay:0.4s">
+            <div class="subject-card__icon subject-card__icon--biology">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3 class="subject-card__title">Біологія</h3>
+            <p class="subject-card__desc">Клітина, генетика, еволюція. Повна програма НМТ.</p>
+            <div class="subject-card__meta"><span>95 уроків</span><span>4.8 ⭐</span></div>
+            <a href="#courses" class="subject-card__link">Детальніше →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="courses" id="courses">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <h2 class="section-title">Тарифи</h2>
+          <p class="section-desc">Обери план, що підходить саме тобі</p>
+        </div>
+        <div class="courses__grid">
+          <article class="plan-card reveal-up" style="--delay:0s">
+            <div class="plan-card__header">
+              <h3 class="plan-card__name">Старт</h3>
+              <div class="plan-card__price">Безкоштовно</div>
+            </div>
+            <ul class="plan-card__features">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> 3 безкоштовних курси</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> 20 тестових завдань/місяць</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Доступ до вебінарів</li>
+              <li class="plan-card__feature--off"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg> Персональний куратор</li>
+              <li class="plan-card__feature--off"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg> Необмежені тести</li>
+            </ul>
+            <button class="btn btn--outline plan-card__btn" data-modal-trigger>Почати</button>
+          </article>
+
+          <article class="plan-card plan-card--featured reveal-up" style="--delay:0.1s">
+            <div class="plan-card__badge">Популярний</div>
+            <div class="plan-card__header">
+              <h3 class="plan-card__name">Про</h3>
+              <div class="plan-card__price">799 <span>грн/міс</span></div>
+            </div>
+            <ul class="plan-card__features">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Усі 8 предметів</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Необмежені тести</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Живі вебінари</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Персональний куратор</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Сертифікат</li>
+            </ul>
+            <button class="btn btn--primary plan-card__btn" data-modal-trigger>Обрати</button>
+          </article>
+
+          <article class="plan-card reveal-up" style="--delay:0.2s">
+            <div class="plan-card__header">
+              <h3 class="plan-card__name">Максимум</h3>
+              <div class="plan-card__price">1499 <span>грн/міс</span></div>
+            </div>
+            <ul class="plan-card__features">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Все з тарифу Про</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> 1-на-1 заняття (4/міс)</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Пробний НМТ онлайн</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Гарантія результату</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Підтримка 24/7</li>
+            </ul>
+            <button class="btn btn--outline plan-card__btn" data-modal-trigger>Обрати</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="results" id="results">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <h2 class="section-title">Результати студентів</h2>
+          <p class="section-desc">Понад 12 000 учнів вже підготувались разом з нами</p>
+        </div>
+
+        <div class="splide reveal-up" id="reviews-slider">
+          <div class="splide__track">
+            <ul class="splide__list">
+              <li class="splide__slide">
+                <article class="review-card">
+                  <div class="review-card__header">
+                    <div class="review-card__avatar review-card__avatar--1">АМ</div>
+                    <div>
+                      <strong class="review-card__name">Аліна Мороз</strong>
+                      <p class="review-card__subject">Математика — 196 балів</p>
+                    </div>
+                    <div class="review-card__score">196</div>
+                  </div>
+                  <p class="review-card__text">eNMT повністю змінила мій підхід до підготовки. Чіткі пояснення, зрозумілі схеми та постійна підтримка куратора — дали результат, про який я мріяла!</p>
+                </article>
+              </li>
+              <li class="splide__slide">
+                <article class="review-card">
+                  <div class="review-card__header">
+                    <div class="review-card__avatar review-card__avatar--2">ДК</div>
+                    <div>
+                      <strong class="review-card__name">Денис Коваль</strong>
+                      <p class="review-card__subject">Фізика — 183 бали</p>
+                    </div>
+                    <div class="review-card__score">183</div>
+                  </div>
+                  <p class="review-card__text">Завдяки живим вебінарам я нарешті розібрався з електродинамікою. Платформа зручна, викладачі топові — рекомендую всім!</p>
+                </article>
+              </li>
+              <li class="splide__slide">
+                <article class="review-card">
+                  <div class="review-card__header">
+                    <div class="review-card__avatar review-card__avatar--3">СП</div>
+                    <div>
+                      <strong class="review-card__name">Софія Петренко</strong>
+                      <p class="review-card__subject">Укр. мова — 191 бал</p>
+                    </div>
+                    <div class="review-card__score">191</div>
+                  </div>
+                  <p class="review-card__text">Система тестів на платформі дуже схожа на реальний НМТ. Практикувалась щодня — і отримала 191 бал. Дякую команді eNMT!</p>
+                </article>
+              </li>
+              <li class="splide__slide">
+                <article class="review-card">
+                  <div class="review-card__header">
+                    <div class="review-card__avatar review-card__avatar--4">ІГ</div>
+                    <div>
+                      <strong class="review-card__name">Ігор Гончар</strong>
+                      <p class="review-card__subject">Історія — 188 балів</p>
+                    </div>
+                    <div class="review-card__score">188</div>
+                  </div>
+                  <p class="review-card__text">Пройшов курс за 3 місяці і склав НМТ на 188. Особливо сподобались інтерактивні картки та хронологічні тести!</p>
+                </article>
+              </li>
+              <li class="splide__slide">
+                <article class="review-card">
+                  <div class="review-card__header">
+                    <div class="review-card__avatar review-card__avatar--5">ВС</div>
+                    <div>
+                      <strong class="review-card__name">Вікторія Стець</strong>
+                      <p class="review-card__subject">Англійська — 179 балів</p>
+                    </div>
+                    <div class="review-card__score">179</div>
+                  </div>
+                  <p class="review-card__text">Почала з рівня A2, закінчила підготовку на B2+ і склала на 179! Дуже круті аудіо-матеріали та grammar тренажер.</p>
+                </article>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <h2 class="section-title">Часті питання</h2>
+        </div>
+        <div class="faq__list">
+          <details class="faq__item reveal-up" style="--delay:0s">
+            <summary class="faq__question">Коли краще почати підготовку до НМТ?
+              <svg class="faq__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq__answer">Ідеально починати за 9–12 місяців до іспиту. Але навіть 3–4 місяці інтенсивної роботи дають значний результат. Головне — системність і регулярні практики.</div>
+          </details>
+          <details class="faq__item reveal-up" style="--delay:0.05s">
+            <summary class="faq__question">Чи є живі заняття з викладачем?
+              <svg class="faq__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq__answer">Так! В тарифах «Про» і «Максимум» доступні щотижневі живі вебінари. В тарифі «Максимум» — ще й індивідуальні заняття 1-на-1 з тьютором.</div>
+          </details>
+          <details class="faq__item reveal-up" style="--delay:0.1s">
+            <summary class="faq__question">Що якщо я не задоволений результатом?
+              <svg class="faq__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq__answer">Ми надаємо 14-денну гарантію повернення коштів без жодних питань. В тарифі «Максимум» діє гарантія результату — якщо не досягнеш цільового балу, повертаємо оплату.</div>
+          </details>
+          <details class="faq__item reveal-up" style="--delay:0.15s">
+            <summary class="faq__question">Чи можна вчитися зі смартфону?
+              <svg class="faq__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq__answer">Абсолютно! Платформа повністю адаптована для мобільних пристроїв. Додаток для iOS та Android в розробці.</div>
+          </details>
+          <details class="faq__item reveal-up" style="--delay:0.2s">
+            <summary class="faq__question">Скільки часу потрібно приділяти щодня?
+              <svg class="faq__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq__answer">Рекомендуємо 1–2 години щодня. Наша система підбирає заняття так, щоб не перевантажувати, але й тримати стабільний прогрес.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner reveal-up">
+      <div class="container cta-banner__inner">
+        <div class="cta-banner__content">
+          <h2 class="cta-banner__title">Готовий розпочати?</h2>
+          <p class="cta-banner__desc">Реєструйся зараз і отримай перший урок безкоштовно</p>
+        </div>
+        <button class="btn btn--white btn--lg" data-modal-trigger>Спробувати безкоштовно</button>
+      </div>
+    </section>
+
+    <section class="contacts" id="contacts">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <h2 class="section-title">Контакти</h2>
+          <p class="section-desc">Маєш питання? Ми завжди на зв'язку</p>
+        </div>
+        <div class="contacts__grid">
+          <address class="contacts__info reveal-left">
+            <div class="contacts__item">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a href="mailto:hello@enmt.ua">hello@enmt.ua</a>
+            </div>
+            <div class="contacts__item">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Київ, Україна (онлайн по всій країні)</span>
+            </div>
+            <div class="contacts__socials">
+              <a href="#" class="contacts__social" aria-label="Telegram">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+              </a>
+              <a href="#" class="contacts__social" aria-label="Instagram">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              </a>
+              <a href="#" class="contacts__social" aria-label="YouTube">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-1.96C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.4 19.54C5.12 20 12 20 12 20s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+              </a>
+            </div>
+          </address>
+          <form class="contact-form reveal-right" data-contact-form novalidate>
+            <div class="contact-form__group">
+              <label class="contact-form__label" for="contact-name">Ім'я</label>
+              <input class="contact-form__input" type="text" id="contact-name" name="name" placeholder="Твоє ім'я" required />
+            </div>
+            <div class="contact-form__group">
+              <label class="contact-form__label" for="contact-email">Email</label>
+              <input class="contact-form__input" type="email" id="contact-email" name="email" placeholder="example@gmail.com" required />
+              <span class="contact-form__error" data-error="email"></span>
+            </div>
+            <div class="contact-form__group">
+              <label class="contact-form__label" for="contact-msg">Повідомлення</label>
+              <textarea class="contact-form__input contact-form__textarea" id="contact-msg" name="message" placeholder="Твоє питання..." rows="4"></textarea>
+            </div>
+            <button class="btn btn--primary contact-form__btn" type="submit">Надіслати</button>
+            <p class="contact-form__success" data-form-success hidden>✅ Дякуємо! Ми зв'яжемось з тобою незабаром.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contacts-footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="footer__logo"><span>e</span>NMT</a>
+        <p class="footer__tagline">Підготовка до НМТ нового покоління</p>
+      </div>
+      <nav class="footer__nav">
+        <h4 class="footer__nav-title">Навчання</h4>
+        <ul class="footer__nav-list">
+          <li><a href="#courses" class="footer__nav-link">Курси</a></li>
+          <li><a href="#subjects" class="footer__nav-link">Предмети</a></li>
+          <li><a href="#results" class="footer__nav-link">Відгуки</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__nav">
+        <h4 class="footer__nav-title">Компанія</h4>
+        <ul class="footer__nav-list">
+          <li><a href="#" class="footer__nav-link">Про нас</a></li>
+          <li><a href="#faq" class="footer__nav-link">FAQ</a></li>
+          <li><a href="#contacts" class="footer__nav-link">Контакти</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__nav">
+        <h4 class="footer__nav-title">Правове</h4>
+        <ul class="footer__nav-list">
+          <li><a href="#" class="footer__nav-link">Умови використання</a></li>
+          <li><a href="#" class="footer__nav-link">Політика конфіденційності</a></li>
+          <li><a href="#" class="footer__nav-link">Cookie-політика</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>© 2026 eNMT. Всі права захищені.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="go-top" data-go-top aria-label="На початок сторінки">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <div class="modal" data-modal role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal__overlay" data-modal-overlay></div>
+    <div class="modal__panel">
+      <button class="modal__close" data-modal-close aria-label="Закрити">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="modal__header">
+        <h2 class="modal__title" id="modal-title">Безкоштовний урок</h2>
+        <p class="modal__subtitle">Залиш свої дані — ми надішлемо доступ до першого уроку</p>
+      </div>
+      <form class="modal__form" data-modal-form novalidate>
+        <div class="modal__group">
+          <label class="modal__label" for="modal-name">Ім'я</label>
+          <input class="modal__input" type="text" id="modal-name" name="name" placeholder="Введи своє ім'я" required />
+        </div>
+        <div class="modal__group">
+          <label class="modal__label" for="modal-email">Email</label>
+          <input class="modal__input" type="email" id="modal-email" name="email" placeholder="example@gmail.com" required />
+          <span class="modal__error" data-modal-email-error></span>
+        </div>
+        <div class="modal__group">
+          <label class="modal__label" for="modal-subject">Предмет</label>
+          <select class="modal__input modal__select" id="modal-subject" name="subject">
+            <option value="">Обери предмет</option>
+            <option>Математика</option>
+            <option>Українська мова</option>
+            <option>Історія України</option>
+            <option>Фізика</option>
+            <option>Англійська мова</option>
+            <option>Біологія</option>
+          </select>
+        </div>
+        <button class="btn btn--primary modal__submit" type="submit">Отримати доступ</button>
+        <p class="modal__success" data-modal-success hidden>🎉 Чудово! Перевір пошту — ми вже відправили доступ!</p>
+      </form>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
